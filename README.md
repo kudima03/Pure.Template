@@ -15,6 +15,6 @@ Project template for new **Pure** ecosystem NuGet libraries.
 | `src/.editorconfig` | Shared code style rules for the Pure ecosystem |
 | `CODEOWNERS` | Default ownership configuration |
 | `CODE_OF_CONDUCT.md` | Contributor code of conduct |
-| `src/dotnet-tools.json` | Tool manifest (CSharpier, Stryker) |
+| `src/.config/dotnet-tools.json` | Tool manifest (CSharpier, Stryker) |
 | `.github/workflows/build-and-test.yml` | CI workflow: restore, build, check formatting, test, and run mutation tests on every pull request targeting `main` (pushes are not built) |
 | `.github/workflows/publish-nuget.yml` | Publish workflow: triggered on git tag push |
